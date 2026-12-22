@@ -2,7 +2,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import './App.css'
 
-const API_URL = 'http://localhost:8080/api/applications'
+const API_URL = 'https://jobtrack-i91s.onrender.com/api/applications';
 
 function App() {
   // LOGIN STATES
